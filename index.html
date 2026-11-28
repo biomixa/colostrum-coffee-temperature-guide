@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Colostrum in Coffee: Temperature Guide and Cool-Down Timer</title>
+<meta name="description" content="How hot is too hot for colostrum? Slide to your drink&#x27;s temperature to see what heat studies on bovine colostrum IgG found, and estimate how long your coffee takes to cool.">
+<link rel="canonical" href="https://biomixa.github.io/colostrum-coffee-temperature-guide/">
+<meta name="theme-color" content="#f7f3ea">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BIOMIXA">
+<meta property="og:title" content="Colostrum and Coffee Temperature Guide">
+<meta property="og:description" content="How hot is too hot for colostrum? Slide to your drink&#x27;s temperature to see what heat studies on bovine colostrum IgG found, and estimate how long your coffee takes to cool.">
+<meta property="og:url" content="https://biomixa.github.io/colostrum-coffee-temperature-guide/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,700&display=swap">
+<link rel="stylesheet" href="bmx.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Colostrum and Coffee Temperature Guide",
+ "url": "https://biomixa.github.io/colostrum-coffee-temperature-guide/",
+ "description": "How hot is too hot for colostrum? Slide to your drink's temperature to see what heat studies on bovine colostrum IgG found, and estimate how long your coffee takes to cool.",
+ "applicationCategory": "HealthApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "isAccessibleForFree": true,
+ "inLanguage": "en-US",
+ "license": "https://opensource.org/licenses/MIT",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "BIOMIXA",
+  "url": "https://biomixa.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "BIOMIXA",
+  "url": "https://biomixa.com/"
+ }
+}
+</script>
+</head>
+<body>
+<a class="bmx-skip" href="#tool">Skip to the tool</a>
+<header class="bmx-wrap bmx-bar bmx-noprint">
+  <a class="bmx-logo" href="https://biomixa.com/" aria-label="BIOMIXA home"><img src="favicon.svg" width="30" height="30" alt="">BIOMIXA</a>
+  <a href="https://biomixa.com/blogs/news">Colostrum guides</a>
+</header>
+<main>
+<div class="bmx-wrap bmx-hero">
+  <h1>Colostrum and Coffee Temperature Guide</h1>
+  <p class="bmx-lead">Colostrum's antibodies are proteins, and heat can damage them. Slide to the temperature of your drink to see what lab studies found, then use the timer to estimate when a hot cup has cooled enough to stir it in.</p>
+</div>
+
+<div class="bmx-wrap bmx-grid" id="tool">
+  <div class="bmx-card">
+    <fieldset class="bmx-field">
+      <legend>Units</legend>
+      <div class="bmx-segs">
+        <label class="bmx-seg"><input type="radio" name="u" value="F" checked><span>°F</span></label>
+        <label class="bmx-seg"><input type="radio" name="u" value="C"><span>°C</span></label>
+      </div>
+    </fieldset>
+    <div class="bmx-field">
+      <div class="bmx-row" style="justify-content:space-between"><label class="bmx-label" for="t">Drink temperature</label><output for="t" id="tv" style="font-weight:600;font-variant-numeric:tabular-nums">—</output></div>
+      <input class="bmx-range" type="range" id="t" min="0" max="100" step="1" value="70" aria-describedby="t-h">
+      <div id="scale" aria-hidden="true" style="height:12px;border-radius:6px;background:linear-gradient(90deg,#7fa8c9 0%,#9cc49a 40%,#f2d06b 55%,#e59b4f 63%,#b23a2e 80%,#7a1f17 100%)"></div>
+      <p class="bmx-hint" id="t-h">Not sure? A kitchen or milk thermometer takes the guesswork out. Typical drinks:</p>
+      <div class="bmx-segs" id="presets"></div>
+    </div>
+  </div>
+  <section class="bmx-out" aria-labelledby="z-h">
+    <h2 class="bmx-kicker" id="z-h">At this temperature</h2>
+    <p class="bmx-big" id="z-name">—</p>
+    <p class="bmx-sub" id="z-text">Needs JavaScript. The full table is below.</p>
+    <p class="bmx-sr" role="status" aria-live="polite" id="live"></p>
+  </section>
+</div>
+
+<div class="bmx-wrap bmx-grid" style="padding-top:0">
+  <form class="bmx-card" id="cool" novalidate aria-labelledby="c-h">
+    <h2 id="c-h">How long until it is cool enough?</h2>
+    <div class="bmx-nums bmx-field">
+      <label class="bmx-num"><span>Coffee now</span><span class="bmx-inp"><input type="number" inputmode="decimal" step="any" name="t0"><i class="u">°F</i></span></label>
+      <label class="bmx-num"><span>Target</span><span class="bmx-inp"><input type="number" inputmode="decimal" step="any" name="tt"><i class="u">°F</i></span></label>
+      <label class="bmx-num"><span>Room</span><span class="bmx-inp"><input type="number" inputmode="decimal" step="any" name="ta"><i class="u">°F</i></span></label>
+    </div>
+    <label class="bmx-num bmx-field"><span>Cup</span><span class="bmx-inp"><select name="k">
+      <option value="0.045">Small ceramic cup, no lid</option>
+      <option value="0.033" selected>Ceramic mug, about 12 oz, no lid</option>
+      <option value="0.025">Paper cup with lid</option>
+      <option value="0.006">Insulated travel mug, lid on</option>
+    </select></span></label>
+    <details class="bmx-field"><summary>Measured it? Make the timer fit your own cup</summary>
+      <p class="bmx-hint">Take the temperature twice, a few minutes apart. The timer then uses your cup's real cooling rate.</p>
+      <div class="bmx-nums">
+        <label class="bmx-num"><span>First reading</span><span class="bmx-inp"><input type="number" inputmode="decimal" step="any" name="m1"><i class="u">°F</i></span></label>
+        <label class="bmx-num"><span>Second reading</span><span class="bmx-inp"><input type="number" inputmode="decimal" step="any" name="m2"><i class="u">°F</i></span></label>
+        <label class="bmx-num"><span>Minutes between</span><span class="bmx-inp"><input type="number" inputmode="decimal" min="0.5" step="any" name="mm"><i>min</i></span></label>
+      </div>
+    </details>
+    <p class="bmx-big" id="c-out" style="color:var(--green)">—</p>
+    <p class="bmx-hint" id="c-sub">A rough physics estimate (Newton's law of cooling). Cups, volume and milk change it; a thermometer is the real test.</p>
+  </form>
+  <div class="bmx-card bmx-prose">
+    <h2>Ways to keep both habits</h2>
+    <ul>
+      <li><strong>Iced coffee or cold brew.</strong> No heat question at all.</li>
+      <li><strong>Mix it into the milk, not the coffee.</strong> Froth colostrum into cold or barely warm milk, then add coffee that has had a few minutes to cool.</li>
+      <li><strong>Take it separately.</strong> In water before your coffee, or in a smoothie later.</li>
+      <li><strong>Wait for "comfortably warm".</strong> If you can hold a sip in your mouth without wincing, you are usually near the warm zone.</li>
+    </ul>
+    <p>The longer answer, with the reasoning, is in our guide <a href="https://biomixa.com/blogs/news/colostrum-and-coffee">Can you put colostrum in coffee?</a></p>
+  </div>
+</div>
+
+<section class="bmx-wrap bmx-section bmx-prose" aria-labelledby="ev-h">
+  <h2 id="ev-h">What the heat studies found</h2>
+  <div class="bmx-scroll"><table class="bmx-tbl">
+    <thead><tr><th scope="col">Temperature</th><th scope="col">What we suggest</th><th scope="col">Evidence</th></tr></thead>
+    <tbody>
+      <tr><td>Up to 113°F / 45°C</td><td>Cold, room temperature or gently warm. Mix freely.</td><td>Below the temperatures tested for heat damage.</td></tr>
+      <tr><td>113–131°F / 45–55°C</td><td>Warm. A reasonable place to stir it in.</td><td>Below 60°C, where liquid colostrum showed no IgG drop.</td></tr>
+      <tr><td>131–140°F / 55–60°C</td><td>Hot. Better to wait a few minutes.</td><td>Liquid colostrum held at 60°C for up to 120 min kept its IgG level (McMartin 2006; Godden 2006). A coffee cup is not that lab setup, so we leave a margin.</td></tr>
+      <tr><td>140–145°F / 60–63°C</td><td>Too hot. Let it cool.</td><td>At 63°C for 120 min, IgG fell by an estimated 34% (McMartin 2006).</td></tr>
+      <tr><td>Above 145°F / 63°C</td><td>Too hot. Most fresh coffee and tea is here.</td><td>Hotter than the conditions where losses were already measured.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Sources: McMartin S, et al. <a href="https://pubmed.ncbi.nlm.nih.gov/16702277/">Heat treatment of bovine colostrum. I: effects of temperature on viscosity and immunoglobulin G level</a>. <em>J Dairy Sci</em>. 2006;89(6):2110–8. Godden S, et al. <a href="https://pubmed.ncbi.nlm.nih.gov/16899682/">Heat-treatment of bovine colostrum. II: effects of heating duration on pathogen viability and immunoglobulin G</a>. <em>J Dairy Sci</em>. 2006;89(9):3476–83.</p>
+  <p>Both studies heated liquid colostrum for calf feeding, not powder stirred into coffee. Time matters as much as temperature, and a cup cools as you drink it. Read the zones as a careful rule of thumb, not a lab result.</p>
+</section>
+
+</main>
+<footer class="bmx-wrap bmx-foot">
+  <p class="bmx-fda"><strong>Disclaimer.</strong> These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Not medical advice — talk to your doctor, especially if pregnant, nursing, or allergic to dairy.</p>
+  <p class="bmx-made">Made by <a href="https://biomixa.com/">BIOMIXA</a> (biomixa.com), who make an unflavored grass-fed colostrum powder in the USA.</p>
+  <p>Free and open source (MIT). No sign-up, no cookies, no tracking. Anything you type stays in your browser.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
